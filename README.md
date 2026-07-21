@@ -3,6 +3,7 @@
 ## Comparative Agricultural Computer Vision Framework for Xcc-Driven Disease Diagnosis
 
 
+
 This repository presents a **comparative computer vision and machine learning framework** for the automated diagnosis of **Bacterial Blight / Black Rot in mustard plants**, a high-impact agricultural disease caused by *Xanthomonas campestris* pv. *campestris* (**Xcc**).
 
 
