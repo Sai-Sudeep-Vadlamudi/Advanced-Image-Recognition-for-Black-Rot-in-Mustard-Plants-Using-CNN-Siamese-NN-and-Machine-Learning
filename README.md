@@ -32,6 +32,7 @@ The project is structured as a **comparative evaluation study**, making it stron
 
 ---
 
+
 ## Problem Statement
 
 Bacterial Blight / Black Rot in mustard plants poses a significant threat to agricultural yield and food security. Because the disease can spread rapidly and damage crop quality, there is a strong need for an **automated, precise, and reliable diagnostic system** capable of identifying infection symptoms from plant images at an early stage.
